@@ -1,0 +1,8 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+*.launch
+
+# IDE workspace state
+.metadata/
+*.bak
